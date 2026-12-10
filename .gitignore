@@ -5,6 +5,10 @@ __pycache__/
 # Virtual environments
 .venv/
 venv/
+.uv/
+
+# uv
+uv.lock
 
 # Test and coverage artifacts
 .pytest_cache/
@@ -12,3 +16,7 @@ venv/
 
 # Local environment files
 .env
+.python-version
+pyproject.toml
+.gitignore
+src/radios_greedy_search/__init__.py
