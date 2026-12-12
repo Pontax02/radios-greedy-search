@@ -17,6 +17,7 @@ uv.lock
 # Local environment files
 .env
 .python-version
+settings.json
 pyproject.toml
 .gitignore
 src/radios_greedy_search/__init__.py
